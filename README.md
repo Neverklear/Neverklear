@@ -49,6 +49,9 @@ I’m passionate about building reliable tech solutions, exploring automation, o
 ## 📫 Connect With Me
 
 - [Email](mailto:cameron@neverklear.tech)
+- 🌐 Website: [neverklear.tech](https://neverklear.tech)
+- 📚 My children's books & poetry: [neverklear.tech/books](https://neverklear.tech/books)
+- 🎮 My Android games (Bubble Trouble 2, Cube Runner: Neon Overdrive): [neverklear.tech/games](https://neverklear.tech/games)
 
 ---
 
